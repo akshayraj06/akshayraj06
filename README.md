@@ -28,7 +28,16 @@
 
 <img src="assets/connect.svg?v=1" alt="Connect with Yedulabad Akshay Raj" width="100%" />
 
-<br/><br/>
+<p>
+  <a href="https://github.com/akshayraj06" target="_blank" rel="noopener noreferrer"><img src="assets/connect-github.svg?v=1" alt="GitHub" width="49%" /></a>
+  <a href="https://www.linkedin.com/in/akshayraj30" target="_blank" rel="noopener noreferrer"><img src="assets/connect-linkedin.svg?v=1" alt="LinkedIn" width="49%" /></a>
+</p>
+<p>
+  <a href="mailto:y.akshayraj30@gmail.com"><img src="assets/connect-email.svg?v=1" alt="Email" width="49%" /></a>
+  <a href="https://www.instagram.com/akshay.raj06" target="_blank" rel="noopener noreferrer"><img src="assets/connect-instagram.svg?v=1" alt="Instagram" width="49%" /></a>
+</p>
+
+<br/>
 
 <img src="assets/footer-quote.svg?v=1" alt="Thought for the Day and Closing Banner" width="100%" />
 
