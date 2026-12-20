@@ -184,12 +184,12 @@
       <!-- Row 1 -->
       <rect x="0" y="0" width="152" height="82" rx="14" fill="#13122a" stroke="url(#iddash_border)" stroke-width="1"/>
       <text x="14" y="22" class="iddash-mono" font-size="9.5" font-weight="600" fill="#7c85ab">TOTAL CONTRIBS</text>
-      <text x="14" y="53" class="iddash-display" font-size="28" font-weight="700" fill="#2bd9ff">496</text>
+      <text x="14" y="53" class="iddash-display" font-size="28" font-weight="700" fill="#2bd9ff">497</text>
       <text x="14" y="70" class="iddash-mono" font-size="9.5" fill="#a8b0d3">last 12 months</text>
 
       <rect x="163" y="0" width="152" height="82" rx="14" fill="#13122a" stroke="url(#iddash_border)" stroke-width="1"/>
       <text x="177" y="22" class="iddash-mono" font-size="9.5" font-weight="600" fill="#7c85ab">CURRENT STREAK</text>
-      <text x="177" y="53" class="iddash-display" font-size="28" font-weight="700" fill="#f4f6ff">0d</text>
+      <text x="177" y="53" class="iddash-display" font-size="28" font-weight="700" fill="#f4f6ff">1d</text>
       <text x="177" y="70" class="iddash-mono" font-size="9.5" fill="#a8b0d3">as of 2026-12-20</text>
 
       <rect x="326" y="0" width="152" height="82" rx="14" fill="#13122a" stroke="url(#iddash_border)" stroke-width="1"/>
@@ -200,7 +200,7 @@
       <!-- Row 2 -->
       <rect x="0" y="92" width="152" height="82" rx="14" fill="#13122a" stroke="url(#iddash_border)" stroke-width="1"/>
       <text x="14" y="114" class="iddash-mono" font-size="9.5" font-weight="600" fill="#7c85ab">ACTIVE DAYS</text>
-      <text x="14" y="145" class="iddash-display" font-size="28" font-weight="700" fill="#2bd9ff">203</text>
+      <text x="14" y="145" class="iddash-display" font-size="28" font-weight="700" fill="#2bd9ff">204</text>
       <text x="14" y="162" class="iddash-mono" font-size="9.5" fill="#a8b0d3">of 365 days (56%)</text>
 
       <rect x="163" y="92" width="152" height="82" rx="14" fill="#13122a" stroke="url(#iddash_border)" stroke-width="1"/>
@@ -210,7 +210,7 @@
 
       <rect x="326" y="92" width="152" height="82" rx="14" fill="#13122a" stroke="url(#iddash_border)" stroke-width="1"/>
       <text x="340" y="114" class="iddash-mono" font-size="9.5" font-weight="600" fill="#7c85ab">REPOS &amp; STARS</text>
-      <text x="340" y="145" class="iddash-display" font-size="26" font-weight="700" fill="#ff4f8b">14 <tspan font-size="16" fill="#7c85ab">/</tspan> 13★</text>
+      <text x="340" y="145" class="iddash-display" font-size="26" font-weight="700" fill="#ff4f8b">15 <tspan font-size="16" fill="#7c85ab">/</tspan> 13★</text>
       <text x="340" y="162" class="iddash-mono" font-size="9.5" fill="#a8b0d3">8 followers · 16 fol.</text>
     </g>
 
@@ -241,7 +241,7 @@
     <!-- DYNAMIC_GRAPH_START -->
     <rect x="0" y="0" width="816" height="236" rx="18" fill="#13122a" stroke="url(#iddash_border)" stroke-width="1.25"/>
     <text x="22" y="28" class="iddash-mono" font-size="11" font-weight="600" fill="#2bd9ff" letter-spacing="1">CONTRIBUTION ACTIVITY GRAPH</text>
-    <text x="255" y="28" class="iddash-mono" font-size="10.5" fill="#9da6cc">496 contributions · 2025-12-21 to 2026-12-20</text>
+    <text x="255" y="28" class="iddash-mono" font-size="10.5" fill="#9da6cc">497 contributions · 2025-12-21 to 2026-12-20</text>
 
     <!-- Legend -->
     <g transform="translate(664, 17)">
@@ -629,15 +629,15 @@
       <rect x="739.5" y="58.0" width="11" height="11" rx="2.5" fill="#124a68"/>
       <rect x="739.5" y="72.5" width="11" height="11" rx="2.5" fill="#181733"/>
       <rect x="739.5" y="87.0" width="11" height="11" rx="2.5" fill="#181733"/>
-      <rect x="754.0" y="0.0" width="11" height="11" rx="2.5" fill="#181733"/>
+      <rect x="754.0" y="0.0" width="11" height="11" rx="2.5" fill="#124a68"/>
     </g>
 
     <!-- Weekly Activity Sparkline -->
     <g transform="translate(24, 176)">
       <text x="0" y="12" class="iddash-mono" font-size="9" fill="#7c85ab">WEEKLY CADENCE</text>
       <g transform="translate(0, 12)">
-        <path d="M5.5,28.9 L20.0,20.4 L34.5,27.2 L49.0,26.4 L63.5,24.7 L78.0,26.4 L92.5,28.1 L107.0,23.8 L121.5,29.8 L136.0,26.4 L150.5,23.0 L165.0,29.8 L179.5,23.8 L194.0,23.8 L208.5,28.1 L223.0,22.1 L237.5,28.1 L252.0,7.7 L266.5,28.1 L281.0,27.2 L295.5,28.1 L310.0,26.4 L324.5,29.8 L339.0,28.1 L353.5,23.8 L368.0,24.7 L382.5,24.7 L397.0,27.2 L411.5,10.2 L426.0,11.1 L440.5,6.0 L455.0,22.1 L469.5,16.2 L484.0,24.7 L498.5,25.5 L513.0,27.2 L527.5,22.1 L542.0,30.6 L556.5,31.5 L571.0,34.0 L585.5,34.0 L600.0,27.2 L614.5,34.0 L629.0,34.0 L643.5,29.8 L658.0,34.0 L672.5,34.0 L687.0,33.2 L701.5,34.0 L716.0,18.7 L730.5,30.6 L745.0,26.4 L759.5,34.0 L759.5,36 L5.5,36 Z" fill="url(#iddash_spark_fill)"/>
-        <path d="M5.5,28.9 L20.0,20.4 L34.5,27.2 L49.0,26.4 L63.5,24.7 L78.0,26.4 L92.5,28.1 L107.0,23.8 L121.5,29.8 L136.0,26.4 L150.5,23.0 L165.0,29.8 L179.5,23.8 L194.0,23.8 L208.5,28.1 L223.0,22.1 L237.5,28.1 L252.0,7.7 L266.5,28.1 L281.0,27.2 L295.5,28.1 L310.0,26.4 L324.5,29.8 L339.0,28.1 L353.5,23.8 L368.0,24.7 L382.5,24.7 L397.0,27.2 L411.5,10.2 L426.0,11.1 L440.5,6.0 L455.0,22.1 L469.5,16.2 L484.0,24.7 L498.5,25.5 L513.0,27.2 L527.5,22.1 L542.0,30.6 L556.5,31.5 L571.0,34.0 L585.5,34.0 L600.0,27.2 L614.5,34.0 L629.0,34.0 L643.5,29.8 L658.0,34.0 L672.5,34.0 L687.0,33.2 L701.5,34.0 L716.0,18.7 L730.5,30.6 L745.0,26.4 L759.5,34.0" fill="none" stroke="url(#iddash_accent)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M5.5,28.9 L20.0,20.4 L34.5,27.2 L49.0,26.4 L63.5,24.7 L78.0,26.4 L92.5,28.1 L107.0,23.8 L121.5,29.8 L136.0,26.4 L150.5,23.0 L165.0,29.8 L179.5,23.8 L194.0,23.8 L208.5,28.1 L223.0,22.1 L237.5,28.1 L252.0,7.7 L266.5,28.1 L281.0,27.2 L295.5,28.1 L310.0,26.4 L324.5,29.8 L339.0,28.1 L353.5,23.8 L368.0,24.7 L382.5,24.7 L397.0,27.2 L411.5,10.2 L426.0,11.1 L440.5,6.0 L455.0,22.1 L469.5,16.2 L484.0,24.7 L498.5,25.5 L513.0,27.2 L527.5,22.1 L542.0,30.6 L556.5,31.5 L571.0,34.0 L585.5,34.0 L600.0,27.2 L614.5,34.0 L629.0,34.0 L643.5,29.8 L658.0,34.0 L672.5,34.0 L687.0,33.2 L701.5,34.0 L716.0,18.7 L730.5,30.6 L745.0,26.4 L759.5,33.2 L759.5,36 L5.5,36 Z" fill="url(#iddash_spark_fill)"/>
+        <path d="M5.5,28.9 L20.0,20.4 L34.5,27.2 L49.0,26.4 L63.5,24.7 L78.0,26.4 L92.5,28.1 L107.0,23.8 L121.5,29.8 L136.0,26.4 L150.5,23.0 L165.0,29.8 L179.5,23.8 L194.0,23.8 L208.5,28.1 L223.0,22.1 L237.5,28.1 L252.0,7.7 L266.5,28.1 L281.0,27.2 L295.5,28.1 L310.0,26.4 L324.5,29.8 L339.0,28.1 L353.5,23.8 L368.0,24.7 L382.5,24.7 L397.0,27.2 L411.5,10.2 L426.0,11.1 L440.5,6.0 L455.0,22.1 L469.5,16.2 L484.0,24.7 L498.5,25.5 L513.0,27.2 L527.5,22.1 L542.0,30.6 L556.5,31.5 L571.0,34.0 L585.5,34.0 L600.0,27.2 L614.5,34.0 L629.0,34.0 L643.5,29.8 L658.0,34.0 L672.5,34.0 L687.0,33.2 L701.5,34.0 L716.0,18.7 L730.5,30.6 L745.0,26.4 L759.5,33.2" fill="none" stroke="url(#iddash_accent)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
     </g>
     <!-- DYNAMIC_GRAPH_END -->
